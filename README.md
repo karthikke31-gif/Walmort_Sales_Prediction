@@ -1,4 +1,4 @@
-# 🛒 Walmart Weekly Sales Forecasting 🚀📈
+# 🛒 Walmart Weekly Sales Predictiion 🚀📈
 
 Predicting future sales like a retail pro – with Machine Learning magic.
 
@@ -92,14 +92,6 @@ Combined 3 CSVs based on `Store` and `Date` keys.
 - Model deployment using Streamlit or Flask  
 - Add holidays & weather impact  
 - Automate with MLOps pipeline (DVC, Docker)
-
----
-
-## 🙌 Author
-
-**Rohit Mannur**  
-📧 rohitmannur@gmail.com  
-🔗 [LinkedIn](https://linkedin.com/in/rohit-mannur-851a82288) | [GitHub](https://github.com/rohitmannur007)
 
 ---
 
